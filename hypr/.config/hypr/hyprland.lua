@@ -92,7 +92,8 @@ hl.config({
         gaps_in  = 5,
         gaps_out = 10,
 
-        border_size = 1,
+        -- No window borders: windows are told apart by the gaps and the shadow.
+        border_size = 0,
 
         col = {
             active_border   = colors.active_border,
